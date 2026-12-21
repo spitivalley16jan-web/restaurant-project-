@@ -1,0 +1,355 @@
+# BUILD A PROFESSIONAL WEBSITE FOR BABA AGENCY
+
+Act as a senior web developer, UI/UX designer, branding expert, and SEO specialist.
+
+I want you to design and develop a complete, modern, premium-looking, mobile-responsive static website for my agricultural retail business.
+
+Do not just provide a plan or sample design. Actually build the complete working website in the project workspace.
+
+# 1. BUSINESS INFORMATION
+
+Business Name: BABA Agency
+
+Business Type: Agricultural Retail Store
+
+Industry: Agriculture and Farming
+
+Location: Lohran Chopad / Loharan Choupat, Ajmer Road, Beawar – 305901, Rajasthan, India.
+
+Phone: +91 9145891808
+
+WhatsApp: +91 9145891808
+
+Google Maps Search Location: Lohran Chopad, Loharan Choupat, Ajmer Road, Beawar, Rajasthan 305901.
+
+Business Description:
+
+BABA Agency is an agricultural retail store providing farmers with essential agricultural inputs and farming products under one roof.
+
+Our product range includes:
+- Fertilizers
+- Agricultural Seeds
+- Pesticides
+- Insecticides
+- Fungicides
+- Herbicides
+- Agricultural Machinery
+- Irrigation Equipment
+- Crop Protection Products
+- Other Agricultural Essentials
+
+Our mission is to support farmers by providing access to agricultural products required throughout the crop-growing cycle.
+
+Brand Tagline:
+"Your Trusted Partner in Agriculture."
+
+Hindi Tagline:
+"किसानों की खेती का भरोसेमंद साथी।"
+
+# 2. CREATE A PROFESSIONAL BRAND LOGO
+
+Create an original, professional logo for BABA Agency.
+
+Logo concept:
+- Include an agricultural symbol such as a growing plant, green crop field, leaf, or wheat.
+- Incorporate the name BABA Agency.
+- Use dark green, natural green, and subtle golden yellow.
+- Make the logo clean, memorable, and professional.
+- It should work on the website, business cards, shop signage, packaging, and social media.
+
+Create:
+1. Main horizontal logo.
+2. Square logo/icon.
+3. Favicon.
+
+Save logo assets inside the project so they can be reused throughout the website.
+
+Do not use an existing company's logo.
+
+# 3. WEBSITE LANGUAGE
+
+The website must support two languages:
+
+1. English
+2. Hindi
+
+Add a visible EN | हिंदी language switcher in the navigation bar.
+
+Requirements:
+- English should be the default language.
+- All important website content must have Hindi translations.
+- Navigation, product categories, buttons, descriptions, contact details, and footer must switch languages.
+- Switching languages should happen instantly without reloading the page.
+- Maintain the same professional design in both languages.
+
+Use natural, farmer-friendly Hindi rather than complicated technical Hindi.
+
+# 4. WEBSITE DESIGN
+
+Design a premium agricultural website with a modern corporate appearance.
+
+Color palette:
+- Dark Forest Green: #14532D
+- Primary Green: #2E7D32
+- Light Green: #DCFCE7
+- Golden Yellow: #F4B400
+- White: #FFFFFF
+- Light Cream: #F9FAF5
+
+Visual direction:
+- Professional agricultural branding.
+- Large, beautiful agricultural photographs.
+- Modern typography.
+- Clean navigation.
+- Attractive product cards.
+- Smooth animations.
+- Premium spacing and layouts.
+- Mobile-first design.
+
+Avoid generic templates and outdated website designs.
+
+# 5. WEBSITE STRUCTURE
+
+Create the following sections:
+
+## A. HOME PAGE
+
+Navigation:
+- Logo
+- Home
+- About Us
+- Products
+- Why Choose Us
+- Contact
+- Language Switcher
+- WhatsApp Enquiry button
+
+Hero section:
+
+Headline:
+"Everything Your Farm Needs, All Under One Roof."
+
+Hindi:
+"खेती से जुड़ी हर जरूरत, अब एक ही जगह।"
+
+Description:
+"From quality seeds and fertilizers to crop protection and agricultural equipment, BABA Agency provides essential farming solutions for every stage of cultivation."
+
+Hindi:
+"बेहतर बीज और खाद से लेकर फसल सुरक्षा और कृषि उपकरणों तक, BABA Agency पर पाएं खेती की हर जरूरी चीज।"
+
+CTA buttons:
+- Explore Our Products
+- Contact Us
+- WhatsApp Enquiry
+
+Use a high-quality full-width farming image showing healthy green agricultural fields.
+
+## B. ABOUT US
+
+Heading: About BABA Agency
+
+Introduce the business as a farmer-focused agricultural retail store.
+
+Include:
+- Who We Are
+- What We Offer
+- Our Mission
+- Our Vision
+- Our Commitment to Farmers
+
+Keep the content professional and trustworthy.
+
+Do not invent establishment dates, years of experience, awards, certifications, or customer statistics.
+
+## C. OUR PRODUCTS
+
+Create a premium product category grid.
+
+Categories:
+
+1. Fertilizers – खाद एवं उर्वरक
+2. Seeds – बीज
+3. Pesticides – कीटनाशक
+4. Insecticides – कीट नियंत्रण उत्पाद
+5. Fungicides – फफूंदनाशक
+6. Herbicides – खरपतवार नियंत्रण उत्पाद
+7. Agricultural Machinery – कृषि मशीनरी
+8. Irrigation Equipment – सिंचाई उपकरण
+9. Crop Protection – फसल सुरक्षा
+10. Other Agricultural Products – अन्य कृषि उत्पाद
+
+Each category must include:
+- Relevant high-quality image.
+- Category name.
+- Short description.
+- WhatsApp enquiry button.
+
+Do not display fake product brands, stock quantities, or prices.
+
+## D. WHY CHOOSE BABA AGENCY?
+
+Create an attractive section highlighting:
+
+- Agricultural Products Under One Roof.
+- Wide Range of Farming Essentials.
+- Farmer-Focused Service.
+- Convenient Product Enquiries.
+- Commitment to Supporting Agriculture.
+
+Use attractive icons and a clean layout.
+
+Do not make unsupported claims.
+
+## E. FARMING AND AGRICULTURE SECTION
+
+Add an educational-looking section called:
+
+"Growing Together with Farmers."
+
+Show attractive agricultural imagery and introduce the importance of:
+- Quality seeds.
+- Balanced crop nutrition.
+- Crop protection.
+- Proper irrigation.
+- Agricultural equipment.
+
+Keep information general and educational. Do not give specific pesticide dosage or chemical application recommendations.
+
+## F. CONTACT US
+
+Display the following verified business details:
+
+Business Name: BABA Agency
+
+Phone: +91 9145891808
+
+WhatsApp: +91 9145891808
+
+Address:
+Lohran Chopad / Loharan Choupat,
+Ajmer Road,
+Beawar – 305901,
+Rajasthan, India.
+
+Add functional buttons:
+
+Call Now:
+tel:+919145891808
+
+WhatsApp:
+https://wa.me/919145891808
+
+Google Maps:
+Create a working Google Maps search link for:
+Lohran Chopad, Ajmer Road, Beawar, Rajasthan 305901, India.
+
+Include a map section or embedded map if technically feasible.
+
+Add a simple enquiry form with:
+- Customer Name
+- Phone Number
+- Message
+
+Do not pretend the form sends messages unless a working backend or form service is configured. Clearly explain if it is frontend-only.
+
+## G. FOOTER
+
+Include:
+- BABA Agency logo.
+- Business description.
+- Quick links.
+- Product categories.
+- Phone number.
+- WhatsApp link.
+- Shop address.
+- Copyright notice.
+
+# 6. WHATSAPP INTEGRATION
+
+WhatsApp is an important feature of this website.
+
+Create a floating WhatsApp button visible throughout the website.
+
+When customers click on product enquiry buttons, open WhatsApp with a pre-filled message.
+
+Example:
+
+"Hello BABA Agency, I want to enquire about your agricultural products. Please share more details."
+
+For individual product categories, automatically include the category name in the enquiry message.
+
+Use the number +919145891808.
+
+# 7. TECHNICAL REQUIREMENTS
+
+Technology:
+- React.js
+- Vite
+- Tailwind CSS
+- Lucide Icons
+
+Requirements:
+- Fully responsive.
+- Fast loading.
+- SEO optimized.
+- Reusable components.
+- Clean project structure.
+- Functional navigation.
+- Mobile-friendly layout.
+- Accessible buttons and forms.
+- Optimized photographs.
+- English/Hindi language functionality.
+- Proper metadata and favicon.
+
+This is a static informational business website.
+
+Do not add:
+- Shopping cart.
+- Online payments.
+- Customer login.
+- Database.
+- Unnecessary backend.
+
+# 8. SEO AND LOCAL SEARCH
+
+Optimize the website for searches related to:
+
+- BABA Agency Beawar.
+- Fertilizer Shop in Beawar.
+- Seeds Shop in Beawar.
+- Pesticides Shop in Beawar.
+- Agricultural Store in Beawar.
+- Agricultural Products in Beawar.
+- Farming Equipment in Beawar.
+
+Add:
+- SEO-friendly title.
+- Meta description.
+- Open Graph tags.
+- LocalBusiness structured data.
+- Relevant image alt text.
+- Proper heading hierarchy.
+
+Use only verified business information in structured data.
+
+# 9. FINAL QUALITY CHECK
+
+Before completing the project:
+
+1. Test all navigation links.
+2. Test English and Hindi language switching.
+3. Test WhatsApp links.
+4. Test phone call links.
+5. Test Google Maps links.
+6. Check the mobile layout.
+7. Check desktop and tablet layouts.
+8. Verify that all product images load.
+9. Fix console errors.
+10. Ensure the website runs successfully.
+
+Create a complete website, not just a landing page mockup.
+
+The final result should look like a premium, established agricultural company website that builds trust among farmers and customers.
+
+Finally, provide instructions for running the project locally and deploying it online.

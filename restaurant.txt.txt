@@ -1,0 +1,163 @@
+# BUILD RESTAURANT MANAGEMENT PORTAL
+
+Act as a senior full-stack React and Python developer.
+
+Build a complete Restaurant Partner Dashboard for a multi-restaurant food delivery marketplace.
+
+Restaurant owners should be able to manage their restaurant, food menu, incoming orders and sales.
+
+## TECHNOLOGY
+
+Frontend:
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Lucide React
+
+Backend:
+- Python FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Pydantic
+- JWT authentication
+
+Connect to the existing shared backend and database.
+
+## FRONTEND DESIGN
+
+Create a Pinterest-inspired restaurant management interface.
+
+Design requirements:
+- Cream and white background.
+- Terracotta accent colours.
+- Food photography.
+- Modern sidebar.
+- Rounded dashboard cards.
+- Elegant typography.
+- Attractive food menu cards.
+- Clean data tables.
+- Responsive layout.
+
+## RESTAURANT PAGES
+
+1. Restaurant Registration
+   - Owner name
+   - Restaurant name
+   - Email
+   - Phone
+   - Address
+   - Restaurant description
+   - Restaurant image
+   - Submit registration
+
+2. Restaurant Login
+   - Email
+   - Password
+   - Authentication
+
+3. Dashboard
+   - Total orders
+   - Today's orders
+   - Completed orders
+   - Pending orders
+   - Total sales
+   - Recent orders
+
+4. Restaurant Profile
+   - Edit restaurant name
+   - Update description
+   - Update address
+   - Update phone
+   - Update restaurant image
+   - Manage opening hours
+
+5. Food Menu Management
+   - Add food item
+   - Upload food image
+   - Add food name
+   - Add description
+   - Select category
+   - Set food price
+   - Edit food items
+   - Delete food items
+   - Enable/disable food availability
+
+6. Order Management
+   - View incoming orders
+   - View order details
+   - Accept orders
+   - Reject orders
+   - Mark orders as preparing
+   - Mark orders as ready for pickup
+   - View completed orders
+
+7. Sales Reports
+   - Daily sales
+   - Monthly sales
+   - Total completed orders
+   - Best-selling dishes
+
+8. Account Settings
+   - Change password
+   - View account information
+   - Logout
+
+## BACKEND FUNCTIONALITY
+
+Create FastAPI APIs for:
+- Restaurant registration
+- Restaurant authentication
+- Restaurant profile management
+- Food category retrieval
+- Food item creation
+- Food item editing
+- Food item deletion
+- Food availability management
+- Incoming orders
+- Order acceptance
+- Order rejection
+- Order preparation updates
+- Ready-for-pickup updates
+- Restaurant sales reports
+
+## DATABASE TABLES
+
+Use:
+- users
+- restaurants
+- restaurant_documents
+- food_categories
+- food_items
+- food_images
+- orders
+- order_items
+- payments
+- order_status_history
+
+## BUSINESS RULES
+
+- Each restaurant owner can manage only their own restaurant.
+- A restaurant must be approved by an administrator before appearing publicly.
+- Restaurant owners can manage only their own menu.
+- Restaurants cannot modify customer payment details.
+- Restaurants can update only permitted order statuses.
+- Food prices must be validated by the backend.
+- Preserve order history even if a food item is removed.
+
+## IMPORTANT
+
+Connect all pages with FastAPI APIs.
+
+Use PostgreSQL for persistent storage.
+
+Build reusable form components.
+
+Provide clear confirmation messages for order acceptance and rejection.
+
+Make the dashboard easy for a non-technical restaurant owner to operate.
+
+Add API documentation and README setup instructions.
+
+Do not build the other three portals in this task.

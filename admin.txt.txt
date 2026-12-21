@@ -1,0 +1,157 @@
+# BUILD FOOD DELIVERY ADMIN PORTAL
+
+Act as a senior full-stack React and Python developer.
+
+Build a complete Admin Dashboard for a multi-restaurant food delivery marketplace.
+
+The admin must have centralized control over users, restaurants, food categories, orders and delivery partners.
+
+## TECHNOLOGY
+
+Frontend:
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Lucide React
+
+Backend:
+- Python FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Pydantic
+- JWT authentication
+
+Use the existing shared backend and database architecture.
+
+## FRONTEND DESIGN
+
+Create a premium Pinterest-inspired admin interface.
+
+Design:
+- Warm cream background.
+- Terracotta accents.
+- White dashboard cards.
+- Elegant typography.
+- Clean sidebar.
+- Rounded corners.
+- Soft shadows.
+- Modern data tables.
+- Simple charts.
+- Responsive layout.
+
+## ADMIN PAGES
+
+1. Admin Login
+   - Email
+   - Password
+   - Secure authentication
+
+2. Dashboard
+   - Total customers
+   - Total restaurants
+   - Total orders
+   - Total delivery partners
+   - Total sales
+   - Pending restaurant approvals
+   - Recent orders
+   - Sales overview chart
+
+3. Customer Management
+   - View customers
+   - Search customers
+   - View customer details
+   - Activate/deactivate customer accounts
+
+4. Restaurant Management
+   - View restaurants
+   - Approve restaurant registrations
+   - Reject restaurant applications
+   - Activate/deactivate restaurants
+   - View restaurant information
+
+5. Food Category Management
+   - Add category
+   - Edit category
+   - Delete category
+   - View categories
+
+6. Order Management
+   - View all orders
+   - Search by order ID
+   - Filter by order status
+   - View order details
+   - Monitor order progress
+
+7. Delivery Partner Management
+   - View delivery partners
+   - View partner details
+   - Approve or reject registration
+   - Activate/deactivate accounts
+
+8. Reports
+   - Daily orders
+   - Monthly orders
+   - Total revenue
+   - Restaurant performance
+   - Order status summary
+
+9. Admin Profile
+   - View profile
+   - Change password
+   - Logout
+
+## BACKEND FUNCTIONALITY
+
+Create APIs for:
+- Admin authentication
+- Dashboard statistics
+- Customer management
+- Restaurant management
+- Restaurant approval
+- Restaurant rejection
+- Food category CRUD
+- Order monitoring
+- Delivery partner management
+- Revenue reports
+- Admin profile
+
+## DATABASE TABLES
+
+Use shared database tables:
+- users
+- restaurants
+- restaurant_documents
+- food_categories
+- food_items
+- orders
+- order_items
+- payments
+- delivery_partners
+- delivery_assignments
+
+## BUSINESS RULES
+
+- Only administrators can access admin APIs.
+- Only authorized administrators can approve restaurants.
+- Maintain accurate order and revenue statistics.
+- Prevent unauthorized account modifications.
+- Do not allow deletion of records that are required for historical order records.
+- Store important administrative changes with timestamps.
+
+## IMPORTANT
+
+Every dashboard card and table must use real database information.
+
+Use reusable components.
+
+Create readable API routes and simple business logic.
+
+Add validation and clear success/error messages.
+
+Include sample development data for demonstration.
+
+Provide setup instructions and Swagger API documentation.
+
+Do not build the customer, restaurant or delivery portal in this task.

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savora — Unified 4-Portal Marketplace Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --cream: #faf6f0;
+        --cream-dark: #f1e8dc;
+        --terracotta: #c85a32;
+        --terracotta-dark: #a94420;
+        --peach: #fbe8dc;
+        --espresso: #2b1d17;
+        --cocoa: #5d483f;
+        --clay: #8f786e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+        background: var(--cream);
+        color: var(--espresso);
+      }
+      h1, h2, h3 { font-family: "Fraunces", Georgia, serif; margin: 0; }
+      .topbar {
+        background: var(--espresso);
+        color: #fff;
+        padding: 14px 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        position: sticky;
+        top: 0;
+        z-index: 30;
+      }
+      .brand { display: flex; align-items: center; gap: 12px; }
+      .brand-badge {
+        width: 36px; height: 36px; border-radius: 12px;
+        background: var(--terracotta); display: grid; place-items: center; font-weight: 700;
+      }
+      .mode-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+      .btn {
+        border: 0; border-radius: 999px; padding: 8px 16px; font-size: 13px;
+        font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex;
+        align-items: center; gap: 6px; transition: 0.15s ease;
+      }
+      .btn-tab { background: rgba(255,255,255,0.12); color: #fff; }
+      .btn-tab.active, .btn-primary { background: var(--terracotta); color: #fff; }
+      .btn-primary:hover { background: var(--terracotta-dark); }
+      .btn-outline { background: var(--cream); color: var(--espresso); border: 1px solid rgba(43,29,23,0.15); }
+      .btn-outline:hover { background: var(--peach); }
+      .container { max-width: 1440px; margin: 0 auto; padding: 28px 24px; }
+      .hero {
+        background: linear-gradient(135deg, var(--peach), #fffdf9);
+        border: 1px solid rgba(43,29,23,0.1);
+        border-radius: 28px;
+        padding: 28px;
+        margin-bottom: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+      .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid rgba(43,29,23,0.1);
+        border-radius: 24px;
+        padding: 22px;
+        box-shadow: 0 10px 30px -12px rgba(43,29,23,0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .status-pill {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+        background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0;
+      }
+      .status-pill.offline { background: #fef2f2; color: #991b1b; border-color: #fecaca; }
+      .creds {
+        background: var(--cream); border: 1px solid rgba(43,29,23,0.08);
+        border-radius: 16px; padding: 12px; font-size: 12px; color: var(--cocoa);
+      }
+      .creds code { font-weight: 700; color: var(--espresso); }
+      .split-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+      @media (max-width: 1000px) { .split-grid { grid-template-columns: 1fr; } }
+      .frame-card {
+        background: #fff;
+        border: 1px solid rgba(43,29,23,0.12);
+        border-radius: 20px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        height: 540px;
+        box-shadow: 0 10px 28px -12px rgba(43,29,23,0.12);
+      }
+      .frame-head {
+        background: var(--cream-dark);
+        padding: 10px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .frame-card iframe {
+        width: 100%;
+        flex: 1;
+        border: 0;
+        background: var(--cream);
+      }
+      .flow-box {
+        margin-top: 24px;
+        background: #fff;
+        border: 1px solid rgba(43,29,23,0.1);
+        border-radius: 24px;
+        padding: 22px;
+      }
+      .flow-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 12px;
+        margin-top: 14px;
+      }
+      .flow-step {
+        background: var(--cream);
+        border-radius: 16px;
+        padding: 14px;
+        font-size: 13px;
+        color: var(--cocoa);
+      }
+      .hidden { display: none; }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">S</div>
+        <div>
+          <div style="font-family: Fraunces, serif; font-size: 18px; font-weight: 600;">
+            Savora 4-Portal Control Hub
+          </div>
+          <div style="font-size: 11px; opacity: 0.72;">
+            Shared FastAPI + PostgreSQL Marketplace
+          </div>
+        </div>
+      </div>
+
+      <div class="mode-tabs">
+        <button id="btn-cards" class="btn btn-tab active" onclick="setMode('cards')">
+          Portal Cards &amp; Credentials
+        </button>
+        <button id="btn-split" class="btn btn-tab" onclick="setMode('split')">
+          2×2 Live Split-View (All 4 at Once)
+        </button>
+        <a id="api-docs-link" href="/docs" target="_blank" class="btn btn-tab">
+          Swagger API Docs ↗
+        </a>
+      </div>
+    </header>
+
+    <div class="container">
+      <section class="hero">
+        <div>
+          <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--terracotta);">
+            Connected Ecosystem
+          </div>
+          <h1 style="font-size: 32px; margin-top: 4px;">Inspect All Four Portals Together</h1>
+          <p style="margin: 8px 0 0; color: var(--cocoa); max-width: 680px; font-size: 14px;">
+            Every portal shares the same PostgreSQL database (<code>food_delivery_db</code>) and
+            FastAPI backend. Switch between <strong>Portal Cards</strong> or <strong>2×2 Live Split-View</strong>
+            to test an order end-to-end across all four roles simultaneously.
+          </p>
+        </div>
+        <button class="btn btn-primary" onclick="openAllTabs()">Open All 4 in Tabs ↗</button>
+      </section>
+
+      <!-- Mode 1: Cards -->
+      <section id="view-cards">
+        <div id="portal-cards" class="cards-grid"></div>
+
+        <div class="flow-box">
+          <h2 style="font-size: 20px;">Recommended End-to-End Test Flow</h2>
+          <div class="flow-steps">
+            <div class="flow-step">
+              <strong>1. Customer Portal (5173)</strong><br />
+              Sign in as Maya, add dishes from <em>Osteria Terracotta</em>, and place an order.
+            </div>
+            <div class="flow-step">
+              <strong>2. Restaurant Portal (5175)</strong><br />
+              Sign in as Marco, click <strong>Accept</strong> → <strong>Mark Preparing</strong> → <strong>Ready for Pickup</strong>.
+            </div>
+            <div class="flow-step">
+              <strong>3. Delivery Portal (5176)</strong><br />
+              Sign in as Lucas, accept the pickup, then mark <strong>Picked Up</strong> → <strong>Out for Delivery</strong> → <strong>Delivered</strong>.
+            </div>
+            <div class="flow-step">
+              <strong>4. Admin Portal (5174)</strong><br />
+              Sign in as Elena to monitor the live order, approve pending kitchens/riders, and inspect updated sales reports.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mode 2: 2x2 Split View -->
+      <section id="view-split" class="hidden">
+        <div id="split-frames" class="split-grid"></div>
+      </section>
+    </div>
+
+    <script>
+      const host = window.location.hostname || "127.0.0.1";
+      const portals = [
+        {
+          id: "customer",
+          name: "Customer Portal",
+          port: 5173,
+          role: "Food Discovery & Ordering",
+          email: "maya@savora.com",
+          pass: "customer123",
+          desc: "Pinterest masonry dish board, restaurants, cart, checkout, order tracking & profile.",
+        },
+        {
+          id: "admin",
+          name: "Admin Portal",
+          port: 5174,
+          role: "Marketplace Control Center",
+          email: "admin@savora.com",
+          pass: "admin123",
+          desc: "Dashboard KPIs, customer/restaurant/rider approvals, category CRUD & revenue reports.",
+        },
+        {
+          id: "restaurant",
+          name: "Restaurant Portal",
+          port: 5175,
+          role: "Partner Kitchen Workspace",
+          email: "marco@osteriaterracotta.com",
+          pass: "restaurant123",
+          desc: "Menu & image management, incoming order accept/reject/ready workflow & sales.",
+        },
+        {
+          id: "delivery",
+          name: "Delivery Partner Portal",
+          port: 5176,
+          role: "Rider Fleet & Dispatch",
+          email: "lucas.rider@savora.com",
+          pass: "delivery123",
+          desc: "Online/offline toggle, pickup assignments, active delivery milestones & earnings.",
+        },
+      ];
+
+      function urlFor(port) {
+        return `http://${host}:${port}/`;
+      }
+
+      const cardsContainer = document.getElementById("portal-cards");
+      portals.forEach((p) => {
+        const el = document.createElement("div");
+        el.className = "card";
+        el.innerHTML = `
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+              <span style="font-size:11px; font-weight:700; text-transform:uppercase; color:var(--terracotta);">${p.role}</span>
+              <span id="status-${p.id}" class="status-pill">Checking...</span>
+            </div>
+            <h2 style="font-size:24px; margin-top:6px;">${p.name}</h2>
+            <p style="font-size:13px; color:var(--cocoa); line-height:1.5; margin:8px 0 0;">${p.desc}</p>
+          </div>
+          <div class="creds">
+            <div><strong>URL:</strong> <code>${urlFor(p.port)}</code></div>
+            <div style="margin-top:4px;"><strong>Demo Login:</strong> <code>${p.email}</code> / <code>${p.pass}</code></div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <a href="${urlFor(p.port)}" target="_blank" class="btn btn-primary" style="flex:1; justify-content:center;">
+              Open ${p.name} ↗
+            </a>
+            <button class="btn btn-outline" onclick="copyCreds('${p.email}', '${p.pass}', this)">
+              Copy Login
+            </button>
+          </div>
+        `;
+        cardsContainer.appendChild(el);
+
+        fetch(urlFor(p.port), { mode: "no-cors" })
+          .then(() => {
+            const badge = document.getElementById(`status-${p.id}`);
+            badge.textContent = `Online · :${p.port}`;
+          })
+          .catch(() => {
+            const badge = document.getElementById(`status-${p.id}`);
+            badge.textContent = `Offline · :${p.port}`;
+            badge.classList.add("offline");
+          });
+      });
+
+      let splitLoaded = false;
+      function setMode(mode) {
+        document.getElementById("btn-cards").classList.toggle("active", mode === "cards");
+        document.getElementById("btn-split").classList.toggle("active", mode === "split");
+        document.getElementById("view-cards").classList.toggle("hidden", mode !== "cards");
+        document.getElementById("view-split").classList.toggle("hidden", mode !== "split");
+
+        if (mode === "split" && !splitLoaded) {
+          splitLoaded = true;
+          const grid = document.getElementById("split-frames");
+          portals.forEach((p) => {
+            const box = document.createElement("div");
+            box.className = "frame-card";
+            box.innerHTML = `
+              <div class="frame-head">
+                <span>${p.name} (:${p.port}) — <span style="font-weight:500; color:var(--cocoa);">${p.email}</span></span>
+                <a href="${urlFor(p.port)}" target="_blank" class="btn btn-outline" style="padding:4px 10px; font-size:11px;">Open Tab ↗</a>
+              </div>
+              <iframe src="${urlFor(p.port)}" title="${p.name}"></iframe>
+            `;
+            grid.appendChild(box);
+          });
+        }
+      }
+
+      function copyCreds(email, pass, btn) {
+        navigator.clipboard?.writeText(`${email} / ${pass}`);
+        const prev = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => (btn.textContent = prev), 1200);
+      }
+
+      function openAllTabs() {
+        portals.forEach((p) => window.open(urlFor(p.port), "_blank"));
+      }
+    </script>
+  </body>
+</html>

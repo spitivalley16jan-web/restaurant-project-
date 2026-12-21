@@ -1,0 +1,146 @@
+# BUILD CUSTOMER FOOD DELIVERY PORTAL
+
+Act as a senior full-stack React and Python developer.
+
+Build a complete Customer Portal for a multi-restaurant food delivery website. The design must be inspired by Pinterest, with a premium editorial food-discovery experience.
+
+## TECHNOLOGY
+Frontend:
+- React.js with Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Lucide React icons
+
+Backend:
+- Python FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Pydantic
+- JWT authentication
+
+## FRONTEND DESIGN
+
+Create a beautiful Pinterest-inspired interface.
+
+Design requirements:
+- Warm cream background.
+- Terracotta and soft peach accent colours.
+- Large food photographs.
+- Pinterest-style masonry food grids.
+- Rounded image cards.
+- Elegant typography.
+- Smooth hover animations.
+- Minimal navigation.
+- Responsive desktop, tablet and mobile layouts.
+
+## CUSTOMER PAGES
+
+1. Home page
+   - Navigation bar
+   - Location selector
+   - Search food and restaurants
+   - Food categories
+   - Promotional banners
+   - Trending food collections
+   - Popular restaurants
+   - Recommended dishes
+
+2. Restaurant listing page
+   - Restaurant cards
+   - Food images
+   - Restaurant ratings
+   - Delivery estimates
+   - Search and filters
+
+3. Restaurant details page
+   - Restaurant information
+   - Food menu
+   - Food categories
+   - Food descriptions
+   - Prices
+   - Add to cart buttons
+
+4. Shopping cart
+   - Display selected food
+   - Increase/decrease quantity
+   - Remove items
+   - Calculate subtotal
+   - Calculate delivery fee
+   - Display final total
+
+5. Checkout page
+   - Select delivery address
+   - Order summary
+   - Cash on Delivery
+   - Demo online payment option
+
+6. My orders
+   - Order history
+   - Order status
+   - Order details
+   - Cancel eligible orders
+
+7. User profile
+   - Personal information
+   - Manage addresses
+   - Change password
+   - Logout
+
+## BACKEND FUNCTIONALITY
+
+Create FastAPI APIs for:
+- User registration
+- Login and logout
+- User profile
+- Address management
+- Restaurant listing
+- Restaurant search
+- Food category listing
+- Food item listing
+- Shopping cart
+- Add/remove cart items
+- Update quantities
+- Checkout
+- Create orders
+- Order history
+- Order cancellation
+
+## DATABASE TABLES
+
+- users
+- customer_addresses
+- restaurants
+- food_categories
+- food_items
+- carts
+- cart_items
+- orders
+- order_items
+- payments
+
+## BUSINESS RULES
+
+- Customers must register or log in before checkout.
+- A cart can contain items from only one restaurant.
+- Calculate order totals on the backend.
+- Do not trust frontend prices.
+- Generate unique order IDs.
+- Customers can only access their own orders.
+- Customers cannot modify restaurant or admin information.
+
+## IMPORTANT
+
+Connect every frontend page to the actual FastAPI backend.
+
+Use PostgreSQL for persistent data.
+
+Do not create non-functional buttons.
+
+Create loading states, error messages and success notifications.
+
+Keep the code simple, modular and easy for a college student to understand and explain.
+
+Generate a README containing setup instructions and API documentation.
+
+Do not build the other three portals in this task.

@@ -1,0 +1,154 @@
+# BUILD FOOD DELIVERY PARTNER PORTAL
+
+Act as a senior full-stack React and Python developer.
+
+Build a complete Delivery Partner Dashboard for a multi-restaurant food delivery marketplace.
+
+The delivery partner should be able to view assigned deliveries, accept assignments and update delivery status.
+
+## TECHNOLOGY
+
+Frontend:
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Lucide React
+
+Backend:
+- Python FastAPI
+- PostgreSQL
+- SQLAlchemy
+- Pydantic
+- JWT authentication
+
+Use the existing shared backend and database.
+
+## FRONTEND DESIGN
+
+Create a modern Pinterest-inspired dashboard.
+
+Design requirements:
+- Warm cream background.
+- Terracotta highlights.
+- White cards.
+- Minimal navigation.
+- Rounded UI elements.
+- Clear delivery status indicators.
+- Easy-to-read order details.
+- Responsive mobile-friendly layout.
+
+## DELIVERY PARTNER PAGES
+
+1. Delivery Partner Registration
+   - Full name
+   - Email
+   - Phone number
+   - Password
+   - Address
+   - Vehicle type
+   - Vehicle registration number
+
+2. Delivery Partner Login
+   - Email
+   - Password
+   - Secure authentication
+
+3. Dashboard
+   - Today's deliveries
+   - Completed deliveries
+   - Pending deliveries
+   - Total earnings
+   - Online/offline availability
+
+4. Delivery Assignments
+   - View assigned orders
+   - Restaurant name
+   - Restaurant address
+   - Customer name
+   - Delivery address
+   - Order ID
+   - Delivery fee
+   - Accept assignment
+
+5. Active Delivery
+   - View accepted assignment
+   - Restaurant pickup information
+   - Customer delivery information
+   - Mark as picked up
+   - Mark as out for delivery
+   - Mark as delivered
+
+6. Delivery History
+   - Previous deliveries
+   - Completed order details
+   - Delivery dates
+   - Earnings per delivery
+
+7. Earnings
+   - Daily earnings
+   - Weekly earnings
+   - Total earnings
+   - Completed delivery count
+
+8. Profile
+   - Personal information
+   - Vehicle details
+   - Update profile
+   - Change password
+   - Logout
+
+## BACKEND FUNCTIONALITY
+
+Create FastAPI APIs for:
+- Delivery partner registration
+- Delivery partner authentication
+- Delivery partner profile
+- Online/offline status
+- View available assignments
+- Accept delivery assignment
+- View active delivery
+- Update pickup status
+- Update out-for-delivery status
+- Complete delivery
+- View delivery history
+- Calculate delivery earnings
+
+## DATABASE TABLES
+
+Use:
+- users
+- delivery_partners
+- delivery_assignments
+- orders
+- order_items
+- restaurants
+- customer_addresses
+- order_status_history
+
+## BUSINESS RULES
+
+- Delivery partners must be approved by admin.
+- Only assigned partners can update their deliveries.
+- A delivery assignment cannot be accepted by multiple partners.
+- A delivery cannot be marked delivered before pickup.
+- Store all status updates in order status history.
+- Calculate earnings from completed deliveries.
+- Delivery partners cannot modify customer orders or restaurant menus.
+
+## IMPORTANT
+
+Build a simple and understandable interface.
+
+Connect frontend forms and dashboard pages to FastAPI.
+
+Use PostgreSQL for permanent data storage.
+
+Add proper validation and error handling.
+
+Provide demo data for college project demonstration.
+
+Document the complete setup process and API endpoints.
+
+Do not build the other three portals in this task.
