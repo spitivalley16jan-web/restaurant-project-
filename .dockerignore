@@ -1,0 +1,8 @@
+**/node_modules
+**/.venv
+**/dist
+**/.vite
+**/__pycache__
+**/.env
+*.log
+.git

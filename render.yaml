@@ -1,0 +1,26 @@
+databases:
+  - name: savora-db
+    databaseName: food_delivery_db
+    user: savora_user
+    plan: free
+
+services:
+  - type: web
+    name: savora-marketplace
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: savora-db
+          property: connectionString
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: JWT_ALGORITHM
+        value: HS256
+      - key: JWT_EXPIRE_MINUTES
+        value: "1440"
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.onrender\.com

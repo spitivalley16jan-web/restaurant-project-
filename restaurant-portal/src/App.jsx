@@ -21,9 +21,12 @@ function ProtectedRoute({ children }) {
   return children;
 }
 
+const routerBase =
+  import.meta.env.BASE_URL === "/" ? "/" : import.meta.env.BASE_URL.replace(/\/+$/, "");
+
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={routerBase}>
       <ToastProvider>
         <AuthProvider>
           <PortalSwitcher current="restaurant" />

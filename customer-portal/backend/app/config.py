@@ -16,8 +16,15 @@ class Settings(BaseSettings):
         "http://localhost:5175,http://127.0.0.1:5175,"
         "http://localhost:5176,http://127.0.0.1:5176"
     )
+    CORS_ORIGIN_REGEX: str = ""
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+
+    @property
+    def sqlalchemy_database_url(self) -> str:
+        if self.DATABASE_URL.startswith("postgres://"):
+            return self.DATABASE_URL.replace("postgres://", "postgresql://", 1)
+        return self.DATABASE_URL
 
     @property
     def cors_origins_list(self) -> list[str]:

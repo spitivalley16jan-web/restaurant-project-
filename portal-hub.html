@@ -97,7 +97,7 @@
         background: var(--cream); border: 1px solid rgba(43,29,23,0.08);
         border-radius: 16px; padding: 12px; font-size: 12px; color: var(--cocoa);
       }
-      .creds code { font-weight: 700; color: var(--espresso); }
+      .creds code { font-weight: 700; color: var(--espresso); word-break: break-all; }
       .split-grid {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -204,19 +204,19 @@
           <h2 style="font-size: 20px;">Recommended End-to-End Test Flow</h2>
           <div class="flow-steps">
             <div class="flow-step">
-              <strong>1. Customer Portal (5173)</strong><br />
+              <strong>1. Customer Portal</strong><br />
               Sign in as Maya, add dishes from <em>Osteria Terracotta</em>, and place an order.
             </div>
             <div class="flow-step">
-              <strong>2. Restaurant Portal (5175)</strong><br />
+              <strong>2. Restaurant Portal</strong><br />
               Sign in as Marco, click <strong>Accept</strong> → <strong>Mark Preparing</strong> → <strong>Ready for Pickup</strong>.
             </div>
             <div class="flow-step">
-              <strong>3. Delivery Portal (5176)</strong><br />
+              <strong>3. Delivery Portal</strong><br />
               Sign in as Lucas, accept the pickup, then mark <strong>Picked Up</strong> → <strong>Out for Delivery</strong> → <strong>Delivered</strong>.
             </div>
             <div class="flow-step">
-              <strong>4. Admin Portal (5174)</strong><br />
+              <strong>4. Admin Portal</strong><br />
               Sign in as Elena to monitor the live order, approve pending kitchens/riders, and inspect updated sales reports.
             </div>
           </div>
@@ -231,6 +231,11 @@
 
     <script>
       const host = window.location.hostname || "127.0.0.1";
+      const isLocalDev =
+        window.location.protocol === "http:" &&
+        ["127.0.0.1", "localhost"].includes(host) &&
+        window.location.port === "8000";
+
       const portals = [
         {
           id: "customer",
@@ -270,49 +275,65 @@
         },
       ];
 
-      function urlFor(port) {
-        return `http://${host}:${port}/`;
+      let unifiedMode = !isLocalDev;
+
+      function urlFor(p) {
+        return unifiedMode ? `${window.location.origin}/${p.id}/` : `http://${host}:${p.port}/`;
       }
 
-      const cardsContainer = document.getElementById("portal-cards");
-      portals.forEach((p) => {
-        const el = document.createElement("div");
-        el.className = "card";
-        el.innerHTML = `
-          <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
-              <span style="font-size:11px; font-weight:700; text-transform:uppercase; color:var(--terracotta);">${p.role}</span>
-              <span id="status-${p.id}" class="status-pill">Checking...</span>
+      function renderHub(useUnified) {
+        unifiedMode = useUnified;
+        const cardsContainer = document.getElementById("portal-cards");
+        cardsContainer.innerHTML = "";
+        portals.forEach((p) => {
+          const targetUrl = urlFor(p);
+          const portLabel = unifiedMode ? `/${p.id}/` : `:${p.port}`;
+          const el = document.createElement("div");
+          el.className = "card";
+          el.innerHTML = `
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+                <span style="font-size:11px; font-weight:700; text-transform:uppercase; color:var(--terracotta);">${p.role}</span>
+                <span id="status-${p.id}" class="status-pill">Checking...</span>
+              </div>
+              <h2 style="font-size:24px; margin-top:6px;">${p.name}</h2>
+              <p style="font-size:13px; color:var(--cocoa); line-height:1.5; margin:8px 0 0;">${p.desc}</p>
             </div>
-            <h2 style="font-size:24px; margin-top:6px;">${p.name}</h2>
-            <p style="font-size:13px; color:var(--cocoa); line-height:1.5; margin:8px 0 0;">${p.desc}</p>
-          </div>
-          <div class="creds">
-            <div><strong>URL:</strong> <code>${urlFor(p.port)}</code></div>
-            <div style="margin-top:4px;"><strong>Demo Login:</strong> <code>${p.email}</code> / <code>${p.pass}</code></div>
-          </div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <a href="${urlFor(p.port)}" target="_blank" class="btn btn-primary" style="flex:1; justify-content:center;">
-              Open ${p.name} ↗
-            </a>
-            <button class="btn btn-outline" onclick="copyCreds('${p.email}', '${p.pass}', this)">
-              Copy Login
-            </button>
-          </div>
-        `;
-        cardsContainer.appendChild(el);
+            <div class="creds">
+              <div><strong>URL:</strong> <code>${targetUrl}</code></div>
+              <div style="margin-top:4px;"><strong>Demo Login:</strong> <code>${p.email}</code> / <code>${p.pass}</code></div>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a href="${targetUrl}" target="_blank" class="btn btn-primary" style="flex:1; justify-content:center;">
+                Open ${p.name} ↗
+              </a>
+              <button class="btn btn-outline" onclick="copyCreds('${p.email}', '${p.pass}', this)">
+                Copy Login
+              </button>
+            </div>
+          `;
+          cardsContainer.appendChild(el);
 
-        fetch(urlFor(p.port), { mode: "no-cors" })
-          .then(() => {
-            const badge = document.getElementById(`status-${p.id}`);
-            badge.textContent = `Online · :${p.port}`;
-          })
-          .catch(() => {
-            const badge = document.getElementById(`status-${p.id}`);
-            badge.textContent = `Offline · :${p.port}`;
-            badge.classList.add("offline");
-          });
-      });
+          fetch(targetUrl, { mode: "no-cors" })
+            .then(() => {
+              const badge = document.getElementById(`status-${p.id}`);
+              badge.textContent = `Online · ${portLabel}`;
+            })
+            .catch(() => {
+              const badge = document.getElementById(`status-${p.id}`);
+              badge.textContent = `Offline · ${portLabel}`;
+              badge.classList.add("offline");
+            });
+        });
+      }
+
+      if (isLocalDev) {
+        fetch("/customer/", { method: "HEAD" })
+          .then((r) => renderHub(r.ok))
+          .catch(() => renderHub(false));
+      } else {
+        renderHub(true);
+      }
 
       let splitLoaded = false;
       function setMode(mode) {
@@ -325,14 +346,16 @@
           splitLoaded = true;
           const grid = document.getElementById("split-frames");
           portals.forEach((p) => {
+            const targetUrl = urlFor(p);
+            const portLabel = unifiedMode ? `/${p.id}/` : `:${p.port}`;
             const box = document.createElement("div");
             box.className = "frame-card";
             box.innerHTML = `
               <div class="frame-head">
-                <span>${p.name} (:${p.port}) — <span style="font-weight:500; color:var(--cocoa);">${p.email}</span></span>
-                <a href="${urlFor(p.port)}" target="_blank" class="btn btn-outline" style="padding:4px 10px; font-size:11px;">Open Tab ↗</a>
+                <span>${p.name} (${portLabel}) — <span style="font-weight:500; color:var(--cocoa);">${p.email}</span></span>
+                <a href="${targetUrl}" target="_blank" class="btn btn-outline" style="padding:4px 10px; font-size:11px;">Open Tab ↗</a>
               </div>
-              <iframe src="${urlFor(p.port)}" title="${p.name}"></iframe>
+              <iframe src="${targetUrl}" title="${p.name}"></iframe>
             `;
             grid.appendChild(box);
           });
@@ -347,7 +370,7 @@
       }
 
       function openAllTabs() {
-        portals.forEach((p) => window.open(urlFor(p.port), "_blank"));
+        portals.forEach((p) => window.open(urlFor(p), "_blank"));
       }
     </script>
   </body>
